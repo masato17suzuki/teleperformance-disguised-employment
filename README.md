@@ -3,7 +3,7 @@
 - Author: Masato Suzuki, a party to the contract and an individual shareholder (one share) of Teleperformance SE
 - Period covered: August 2024 – May 2026
 - DOI: https://doi.org/10.5281/zenodo.25825664 (English record) and https://doi.org/10.5281/zenodo.25825750 (Japanese record)
-- Version: 2 (31 December 2026). The DOIs above hold the earlier version.
+- Revised: 31 December 2026. The DOIs above hold this same version.
 - Original documents: [Evidence_Book.pdf](Evidence_Book.pdf) (22 exhibits); quotations from them: [EVIDENCE.md](EVIDENCE.md)
 - Language: English
 - Keywords: Teleperformance, TP, Malaysia, disguised employment, worker misclassification, Independent Contractor Agreement, ICA, false self-employment, bogus self-employment, cross-border remote work, AI governance, ISO/IEC 42001, vigilance plan, shareholder questions
@@ -188,7 +188,7 @@ The company published the questions with names reduced to initials. The names in
 
 **Question 2 (excerpt)**
 
-> The ICA bears the characteristics of an AI-generated template lacking jurisdiction-specific legal safeguards for both Japanese and Malaysian labor law. TPMY's Country Manager (A.) and HR management were operating this ICA structure organizationally. (1) Does the AI Innovation Committee's governance framework include mandatory legal compliance screening of AI-generated employment contracts before execution? (2) If AI tools were used in creating or distributing this ICA, does TPMY acknowledge that its compliance detection and mitigation functions failed? (3) If AI tools were not used, how does the Group explain the governance gap between its stated AI-driven transformation and the high-risk legal practices left unchecked at TPMY?
+> The ICA bears the characteristics of an AI-generated template lacking jurisdiction-specific legal safeguards for both Japanese and Malaysian labor law. TPMY's Country Manager (A. [Andy Rangel]) and HR management were operating this ICA structure organizationally. (1) Does the AI Innovation Committee's governance framework include mandatory legal compliance screening of AI-generated employment contracts before execution? (2) If AI tools were used in creating or distributing this ICA, does TPMY acknowledge that its compliance detection and mitigation functions failed? (3) If AI tools were not used, how does the Group explain the governance gap between its stated AI-driven transformation and the high-risk legal practices left unchecked at TPMY?
 
 **Question 3 (excerpt)**
 
@@ -237,7 +237,7 @@ The reply to question 5 differs in strength between languages. The French versio
 - In its small claims defence the company said the deduction was legitimate, based on an arrangement conveyed verbally and acknowledged by the author. [DOCUMENT] The nine pages of the defence held by the author include no document showing such an agreement. [DOCUMENT] The author's own court filing of 15 April 2025 states: "the Plaintiff never agreed to any such unpaid leave". [DOCUMENT]
 - The company said the author had not reported to work since 17 February 2025. [DOCUMENT] Yet its own email of 9 April describes 1 to 18 March as leave on full pay and the period from 19 March as leave on half pay. [DOCUMENT]
 - The company said the refund was made without admission of liability and that the claim was an abuse of process. [DOCUMENT] Yet it returned the full amount three days after the claim was filed. [DOCUMENT]
-- The company said the CEO invited the author to a meeting at the Labour Department on 11 April and that the author did not attend. [DOCUMENT] In the final notice of the day before, 10 April, the author had told the company that all further responses must be in writing and that no further meetings would be accepted. [DOCUMENT]
+- The company said the CEO invited the author to a meeting at the Labour Department on 11 April and that the author did not attend. [DOCUMENT] In the final notice of the day before, 10 April, the author had told the company that all further responses must be in writing and that no further meetings would be accepted. In the rebuttal of 13 April the author wrote: "I did not refuse, but requested written communication to ensure transparency and accountability." [DOCUMENT]
 
 ## What the company and the authorities have not provided
 
