@@ -4,6 +4,7 @@
 - Period covered: August 2024 – May 2026
 - DOI: https://doi.org/10.5281/zenodo.25825664 (English record) and https://doi.org/10.5281/zenodo.25825750 (Japanese record)
 - Version: 2 (31 December 2026). The DOIs above hold the earlier version.
+- Original documents: [Evidence_Book.pdf](Evidence_Book.pdf) (22 exhibits); quotations from them: [EVIDENCE.md](EVIDENCE.md)
 - Language: English
 - Keywords: Teleperformance, TP, Malaysia, disguised employment, worker misclassification, Independent Contractor Agreement, ICA, false self-employment, bogus self-employment, cross-border remote work, AI governance, ISO/IEC 42001, vigilance plan, shareholder questions
 
@@ -22,7 +23,7 @@ Each statement is labelled so that readers can separate fact from opinion.
 
 I accuse Teleperformance Malaysia Sdn Bhd (TPMY), the Malaysian subsidiary of Teleperformance SE, of disguised employment. I do this so that there are no more victims.
 
-**TPMY had me sign two contracts with the same start date, 18 December 2024: one as an employee, the other saying I was not an employee.** The first was a two-year employment contract. The second was an Independent Contractor Agreement (ICA) stating that I was not an employee "for any purposes". Lewis Chung, Senior Director of Talent Acquisition, signed both for the company. [DOCUMENT]
+**TPMY put me under two contracts with the same start date, 18 December 2024: one as an employee, the other saying I was not an employee.** The first was a two-year employment contract. The second was an Independent Contractor Agreement (ICA) stating that I was not an employee "for any purposes". Lewis Chung, Senior Director of Talent Acquisition, signed both for the company. [DOCUMENT]
 
 **The ICA was contracting in name only.** It fixed five consecutive days a week, nine hours a day including a one-hour break, and an average of 40 hours a week. The company decided the shifts. The company and its client set the KPIs. The company could inspect, stop or alter my work. The company's training notice called it training for new TPMY employees. [DOCUMENT]
 
@@ -32,7 +33,7 @@ I accuse Teleperformance Malaysia Sdn Bhd (TPMY), the Malaysian subsidiary of Te
 
 **This is disguised employment.** It was contracting in name and employment in substance. [OPINION]
 
-**The company cut my pay. Three days after I sued, it returned the money.** My payslip of 4 April 2025 showed a deduction of MYR 1,970.97. On 9 April Kisyein Kumar Kunasegaran, HR Business Partner, wrote that the arrangement had been mutually agreed. [DOCUMENT] I had made no such agreement. [TESTIMONY] On 15 April I filed small claim PA-A77-23-04/2025. On 17 April I told the CEO, Andy Rangel, about the claim by email. On 18 April the company returned the full amount. I had demanded a written apology from the CEO. None was issued, as the company's own defence states. The company denies liability. [DOCUMENT]
+**The company cut my pay. Three days after I sued, it returned the money.** My payslip of 4 April 2025 showed a deduction of MYR 1,970.97. On 9 April Kisyein Kumar Kunasegaran, HR Business Partner, wrote that the arrangement had been mutually agreed. [DOCUMENT] I had made no such agreement, as my court filing of 15 April states. [DOCUMENT] On 15 April I filed small claim PA-A77-23-04/2025. On 17 April I told the CEO, Andy Rangel, about the claim by email. On 18 April the company returned the full amount. I had demanded a written apology from the CEO. None was issued, as the company's own defence states. The company denies liability. [DOCUMENT]
 
 **Asked in public, the company did not answer.** On 21 May 2026 the parent company published my ten shareholder questions and its replies. It did not say who reviewed the ICA, or when. It did not say whether AI was used to create it. It did not say how many complaints had been made to labour authorities or courts. [PUBLIC]
 
@@ -233,7 +234,7 @@ The reply to question 5 differs in strength between languages. The French versio
 ## The company's claims and the rebuttal
 
 - The company describes the ICA as a contractor arrangement in which invoicing, individual tax responsibility and the waiver of benefits are accepted before engagement. [PUBLIC] The same ICA fixes working days, hours, and company-determined shifts and KPIs. [DOCUMENT]
-- In its small claims defence the company said the deduction was legitimate, based on an arrangement conveyed verbally and acknowledged by the author. [DOCUMENT] The nine pages of the defence held by the author include no document showing such an agreement. [DOCUMENT] The author did not agree. [TESTIMONY]
+- In its small claims defence the company said the deduction was legitimate, based on an arrangement conveyed verbally and acknowledged by the author. [DOCUMENT] The nine pages of the defence held by the author include no document showing such an agreement. [DOCUMENT] The author's own court filing of 15 April 2025 states: "the Plaintiff never agreed to any such unpaid leave". [DOCUMENT]
 - The company said the author had not reported to work since 17 February 2025. [DOCUMENT] Yet its own email of 9 April describes 1 to 18 March as leave on full pay and the period from 19 March as leave on half pay. [DOCUMENT]
 - The company said the refund was made without admission of liability and that the claim was an abuse of process. [DOCUMENT] Yet it returned the full amount three days after the claim was filed. [DOCUMENT]
 - The company said the CEO invited the author to a meeting at the Labour Department on 11 April and that the author did not attend. [DOCUMENT] In the final notice of the day before, 10 April, the author had told the company that all further responses must be in writing and that no further meetings would be accepted. [DOCUMENT]
